@@ -59,7 +59,7 @@
 • **``bey/AIC:Special/AIF:AI_NPC_Bey_Visit``** — Spawn C.J. as a visitor with fish quest, buy/sell, and model making.  
 • **``chy/AIC:Special/AIF:AI_NPC_Chy_Visit``** — Spawn Flick as a visitor with bug buy/sell and model making.  
 • **``rcm/AIC:Special/AIF:AI_NPC_Rcm``** — Spawn Timmy as a shopkeeper with buy/sell, turnip market, and hot item features.  
-• **``gstA/AIC:Gst/AIF:AI_NPC_Gst``** — Spawn Wisp as a visitor with spirit pieces hunt / normal quest (Only appears at correct time of night / Is buggy).  
+• **``gstA/AIC:Gst/AIF:AI_NPC_Gst``** — Spawn Wisp as a visitor with spirit pieces hunt / normal quest (Only appears at correct time / buggy).  
 • **``crd00/AIC:Indoor/AIF:AI_NPC_Indoor``** — Spawn Alfonso (Alligator villager 0) as a villager in a house (assumes identity of towns villager 0 AKA acts, talks, and counts as the first villager in your town / assumed villager identity can't be changed to my knowledge).  
 
 ---
