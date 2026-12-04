@@ -62,6 +62,18 @@
 • **``gstA/AIC:Gst/AIF:AI_NPC_Gst``** — Spawn Wisp as a visitor with spirit pieces hunt / normal quest (Only appears at correct time / buggy).  
 • **``crd00/AIC:Indoor/AIF:AI_NPC_Indoor``** — Spawn Alfonso (Alligator villager 0) as a villager in a house (assumes identity of towns villager 0 AKA acts, talks, and counts as the first villager in your town / assumed villager identity can't be changed to my knowledge).  
 
+To use in BYML file you'd paste the following beneath ``3cbaa541:`` in your BYML of choice:
+
+```   
+    - 6be92e19: !l 1
+      90dcd485: {2814d70c: 130.00000, 3dbac09d: 180.00000, dd29f651: 0.00000}  
+      a1ddf1de: !u 3791976492
+      dcfc7603: !u 3262127627
+      e46fbfe4: bey/AIC:Special/AIF:AI_NPC_Bey_Visit
+```
+
+Replace values as needed and make sure to change the values of ``90dcd485:`` to good XYZ coordinates for your NPC to spawn at in the room / stage less they spawn off-screen, underground, etc.
+
 ---
 **NPC_ID** = tgr01, cat05, etc##  
 **EventflowID** = Name of Eventflow to Use AKA typically AI_NPC_(NPC_ID)_Etc or similar. Just search RomFS/EventFlow/* of your game dump for likely candidates.
