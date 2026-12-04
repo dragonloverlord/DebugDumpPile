@@ -18,7 +18,7 @@
 
 • **Totakeke** — K.K. Slider live performance AI (tkka/AIC:Totakeke/AIF:AI_NPC_Tkk).  
 • **DJKK** — DJ K.K. festival AI (tkkB/AIC:DJKK/AIF:AI_NPC_Tkk_Wherearen).  
-• **Gst** — Wisp (gstA / gstB) spirit AI (gstA/AIC:Gst/AIF:AI_NPC_Gst).  
+• **Gst** — Wisp (gstA / gstB) spirit AI (gst/AIC:Gst/AIF:AI_NPC_Gst).  
 • **Seo** — Pascal (seo) swimming/scallop AI (seo/AIC:Seo/AIF:AI_NPC_Seo).  
 
 ## **Facility, Shop & Event Controllers**
